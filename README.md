@@ -18,7 +18,7 @@ OTC administra su capital humano en una PWA construida a la medida y hospedada e
 - `docs/ETAPA_4.md` — Modelo dimensional lógico: los cuatro pasos de Kimball, grano, métricas, dimensiones y la definición de cada tabla de hechos y dimensión.
 - `notebooks/ETAPA_4_MODELO_DIMENSIONAL_OTC.ipynb` — Notebook ejecutado que valida el grano y la integridad referencial, construye el hecho con sus llaves y genera los diagramas.
 - `docs/modelo_dimensional_logico.png` y `docs/matriz_bus.png` — Diagramas del modelo y de las dimensiones conformadas, generados por código, no dibujados a mano.
-- `docs/ETAPA_5.md` — Documento de la Etapa 5: perfil de las nueve dimensiones, respuestas a las nueve preguntas de análisis, solución para Dirección y guía de replicabilidad. La versión para entrega está en `docs/ETAPA_5.pdf` y la versión web en `docs/ETAPA_5.html`.
+- `notebooks/ANALISIS_PROFUNDO_OTC.ipynb` — Notebook ejecutado del análisis profundo: las diecinueve figuras que sostienen el documento de la Etapa 5, de la pirámide de edad a la curva ROC, con el tamaño de muestra y la prueba de cada bloque. Las salidas son agregados, sin nombres, sueldos ni identificadores.\n- `docs/ETAPA_5.md` — Documento de la Etapa 5: perfil de las nueve dimensiones, respuestas a las nueve preguntas de análisis, solución para Dirección y guía de replicabilidad. La versión para entrega está en `docs/ETAPA_5.pdf` y la versión web en `docs/ETAPA_5.html`.
 - `sql/01_esquema_dimensional.sql` — Esquema físico del modelo: 9 dimensiones, 3 hechos, índices y vistas de consumo.
 - `sql/02_perfil_dimensiones.sql` — Consultas de valores distintos, nulos y rangos por cada atributo de cada dimensión.
 - `sql/03_preguntas_analisis.sql` — 24 consultas que responden las nueve preguntas del reto.
